@@ -64,6 +64,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [time.is](https://time.is/) | Exact time, anywhere, no fuss |
 | [10 Minute Mail](https://10minutemail.com/) | Temporary disposable email inbox |
 | [TinyURL](https://tinyurl.com/) | Shorten long links instantly |
+| [YouTube Shorts to video link converter](https://sheltered.app/youtube-shorts-to-video) | Paste a shared Short and choose a timestamp from the message. Copy a regular watch link without forwarding the chat or playlist. |
 | [Speedtest](https://www.speedtest.net/) | Test internet speed instantly |
 | [MicroTools](https://tools.splitlight.ai) | 18+ free developer utilities that run in the browser, no sign-up |
 | [Hookdeck Inspect](https://inspect.hookdeck.com) | Free webhook test URLs with no account |
